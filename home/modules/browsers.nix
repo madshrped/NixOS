@@ -21,4 +21,9 @@ in
     enable = true;
     settings = { };
   };
+
+  programs.brave = {
+    enable = true;
+    settings = { };
+  };
 }

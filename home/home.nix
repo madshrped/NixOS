@@ -13,7 +13,7 @@ in
     ./home-args.nix
     ./modules/btop.nix
     ./modules/git.nix
-    ./modules/firefox.nix
+    ./modules/browsers.nix
     ./modules/kitty.nix
     ./modules/portals.nix
     ./modules/plasma.nix
