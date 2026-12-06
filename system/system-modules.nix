@@ -12,6 +12,7 @@
     ./modules/shell/zsh.nix
     ./modules/printing.nix
     ./modules/network-stuff.nix
+    ./modules/nix-ld.nix
     #./modules/keyd/keyd.nix
   ];
 
