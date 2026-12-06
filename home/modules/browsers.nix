@@ -24,6 +24,5 @@ in
 
   programs.brave = {
     enable = true;
-    settings = { };
   };
 }
